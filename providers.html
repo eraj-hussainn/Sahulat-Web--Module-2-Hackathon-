@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css"><title>Find Providers – Sahulat</title></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main">
+<!-- <section class="page-banner"><div class="container"><h1 style="font-size:2rem" data-i18n="find_providers"></h1><p data-i18n="find_sub"></p></div></section> -->
+<section class="page-banner">
+  <div class="container">
+    <div>
+      <p class="crumbs"><a href="index.html" data-i18n="nav_home"></a> / <span data-i18n="nav_providers"></span></p>
+      <h1 style="font-size:2rem" data-i18n="find_providers"></h1>
+      <p data-i18n="find_sub"></p>
+    </div>
+    <div class="banner-side">
+      <div class="banner-stat"><strong>24</strong><span data-i18n="stat_providers"></span></div>
+      <div class="banner-stat"><strong>10</strong><span data-i18n="stat_areas"></span></div>
+      <div class="banner-stat"><strong style="color:var(--star)">★ 4.6</strong><span data-i18n="stat_rating"></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <form class="filters" id="filterForm" role="search" onsubmit="return false">
+    <div class="field" style="margin:0"><label for="fSearch" data-i18n="f_search"></label><input id="fSearch" type="search" data-i18n-ph="f_search_ph" autocomplete="off"></div>
+    <div class="field" style="margin:0"><label for="fCategory" data-i18n="f_category"></label><select id="fCategory"></select></div>
+    <div class="field" style="margin:0"><label for="fArea" data-i18n="f_area"></label><select id="fArea"></select></div>
+    <div class="field" style="margin:0"><label for="fSort" data-i18n="f_sort"></label>
+      <select id="fSort"><option value="rating" data-i18n="sort_rating"></option><option value="low" data-i18n="sort_price_low"></option><option value="high" data-i18n="sort_price_high"></option><option value="exp" data-i18n="sort_exp"></option></select></div>
+  </form>
+  <div class="cat-pills" id="catPills" role="group" aria-label="Categories"></div>
+  <div class="filter-bar-2">
+    <label class="check"><input type="checkbox" id="fVerified"><span data-i18n="verified_only"></span></label>
+    <label class="check"><input type="checkbox" id="fSaved"><span data-i18n="saved_only"></span></label>
+    <button class="btn btn-secondary btn-sm" id="clearBtn" type="button"><i class="fa-solid fa-rotate-left"></i><span data-i18n="clear_filters"></span></button>
+    <span class="result-count" id="resultCount" aria-live="polite"></span>
+  </div>
+  <div class="grid grid-3" id="providerGrid"><p class="loading">Loading…</p></div>
+</div>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/providers-data.js"></script><script src="js/app.js"></script><script src="js/providers.js"></script>
+</body></html>

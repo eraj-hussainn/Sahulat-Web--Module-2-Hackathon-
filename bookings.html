@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>My Bookings – Sahulat</title>
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <!-- <section class="page-banner">
+      <div class="container">
+        <h1 style="font-size:2rem" data-i18n="my_bookings"></h1>
+        <p data-i18n="my_bookings_sub"></p>
+      </div>
+    </section> -->
+    <section class="page-banner">
+      <div class="container">
+        <div>
+          <p class="crumbs"><a href="index.html" data-i18n="nav_home"></a> / <span data-i18n="nav_bookings"></span></p>
+          <h1 style="font-size:2rem" data-i18n="my_bookings"></h1>
+          <p data-i18n="my_bookings_sub"></p>
+        </div>
+        <div class="banner-side">
+          <a class="btn btn-primary" href="booking.html"><i class="fa-solid fa-plus"></i><span data-i18n="book_new"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container" style="padding-top:32px">
+      <div class="stat-row" id="stats"></div>
+      <div class="filter-bar-2">
+        <div class="cat-pills" id="tabs" style="margin:0" role="group"></div>
+        <input id="bSearch" type="search" data-i18n-ph="search_bookings"
+          style="max-width:280px;margin-inline-start:auto">
+        <button class="btn btn-secondary btn-sm" id="clearCancelled" type="button"><i
+            class="fa-solid fa-broom"></i><span data-i18n="clear_cancelled"></span></button>
+      </div>
+      <div class="grid grid-3" id="bookingGrid"></div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <div class="modal-back" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal">
+      <h3 id="mTitle" data-i18n="cancel_q"></h3>
+      <p data-i18n="cancel_d"></p>
+      <div class="modal-actions"><button class="btn btn-secondary" id="mKeep" data-i18n="keep"></button><button
+          class="btn btn-danger" id="mYes" data-i18n="yes_cancel"></button></div>
+    </div>
+  </div>
+  <script src="js/providers-data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/bookings.js"></script>
+</body>
+
+</html>

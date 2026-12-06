@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Contact – Sahulat</title>
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <!-- <section class="page-banner">
+      <div class="container">
+        <h1 style="font-size:2rem" data-i18n="contact_title"></h1>
+        <p data-i18n="contact_sub"></p>
+      </div>
+    </section> -->
+    <section class="page-banner">
+      <div class="container">
+        <div>
+          <p class="crumbs"><a href="index.html" data-i18n="nav_home"></a> / <span data-i18n="nav_contact"></span></p>
+          <h1 style="font-size:2rem" data-i18n="contact_title"></h1>
+          <p data-i18n="contact_sub"></p>
+        </div>
+        <div class="banner-side">
+          <div class="banner-badge">
+            <i class="fa-solid fa-headset"></i>
+            <div><span data-i18n="support_hours"></span><small data-i18n="support_time"></small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- <div class="container" style="padding-top:32px">
+      <div class="contact-cards" id="contactCards"></div>
+      <div class="layout-2">
+        <form class="card" id="contactForm" novalidate>
+          <h3 style="margin-bottom:16px" data-i18n="c_send"></h3>
+          <div class="field" id="c-name"><label for="cName" data-i18n="c_name"></label><input id="cName" type="text"
+              autocomplete="name"><span class="err" id="ce-name"></span></div>
+          <div class="field" id="c-email"><label for="cEmail" data-i18n="c_email"></label><input id="cEmail"
+              type="email" autocomplete="email" placeholder="name@example.com"><span class="err" id="ce-email"></span>
+          </div>
+          <div class="field" id="c-message"><label for="cMessage" data-i18n="c_message"></label><textarea id="cMessage"
+              rows="5"></textarea><span class="err" id="ce-message"></span></div>
+          <button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i><span
+              data-i18n="c_send"></span></button>
+        </form>
+        <div id="visitBox"></div>
+      </div>
+    </div> -->
+    <div class="container" style="padding-top:32px">
+      <div class="contact-cards" id="contactCards"></div>
+      <!-- <form class="card" id="contactForm" style="max-width:720px;margin:0 auto" novalidate> -->
+        <form class="card" id="contactForm" novalidate>
+
+        <h3 style="margin-bottom:16px" data-i18n="c_send"></h3>
+        <div class="form-grid">
+          <div class="field" id="c-name"><label for="cName" data-i18n="c_name"></label><input id="cName" type="text"
+              autocomplete="name"><span class="err" id="ce-name"></span></div>
+          <div class="field" id="c-email"><label for="cEmail" data-i18n="c_email"></label><input id="cEmail"
+              type="email" autocomplete="email" placeholder="name@example.com"><span class="err" id="ce-email"></span>
+          </div>
+        </div>
+        <div class="field" id="c-message"><label for="cMessage" data-i18n="c_message"></label><textarea id="cMessage"
+            rows="5"></textarea><span class="err" id="ce-message"></span></div>
+        <button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i><span
+            data-i18n="c_send"></span></button>
+      </form>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="visit_us"></h2>
+          <p data-i18n="address_note"></p>
+        </div>
+        <div id="visitBox"></div>
+      </div>
+    </section>
+
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/providers-data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+
+</html>

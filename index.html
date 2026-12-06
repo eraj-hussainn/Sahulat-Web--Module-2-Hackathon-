@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Sahulat – Everyday Services, Made Simple</title>
+  <meta name="description" content="Book trusted home, health, bills and education services in Karachi.">
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill"><i class="fa-solid fa-shield-halved"></i><span data-i18n="hero_pill"></span></span>
+          <h1 data-i18n="hero_title"></h1>
+          <p class="lead" data-i18n="hero_text"></p>
+          <form class="search-box" id="heroSearch" role="search">
+            <label for="heroInput" class="sr-only">Search</label>
+            <i class="fa-solid fa-magnifying-glass"
+              style="align-self:center;margin-inline-start:8px;color:var(--muted)"></i>
+            <input id="heroInput" type="search" data-i18n-ph="search_ph" list="suggest" autocomplete="off">
+            <datalist id="suggest"></datalist>
+            <button class="btn btn-primary" type="submit" data-i18n="search_btn"></button>
+          </form>
+          <div class="quick-tags"><span data-i18n="popular"></span>
+            <a class="chip-link" href="providers.html?q=cleaning">Cleaning</a><a class="chip-link"
+              href="providers.html?q=electrician">Electrician</a><a class="chip-link"
+              href="providers.html?q=AC%20Repair">AC Repair</a><a class="chip-link"
+              href="providers.html?q=tutor">Tutor</a>
+          </div>
+          <div class="stats">
+            <div><strong id="statProviders">–</strong><span data-i18n="stat_providers"></span></div>
+            <div><strong id="statAreas">–</strong><span data-i18n="stat_areas"></span></div>
+            <div><strong id="statRating">–</strong><span data-i18n="stat_rating"></span></div>
+          </div>
+        </div>
+        <div class="hero-art"><img src="assets/hero.svg" alt="Phone screen showing the Sahulat booking app"></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="top-actions">
+          <div class="section-head" style="margin:0">
+            <h2 data-i18n="cat_title"></h2>
+            <p data-i18n="cat_sub"></p>
+          </div><a class="btn btn-secondary" href="services.html" data-i18n="all_services"></a>
+        </div>
+        <div class="grid grid-4" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head center">
+          <h2 data-i18n="how_title"></h2>
+          <p data-i18n="how_sub"></p>
+        </div>
+        <div class="grid grid-3">
+          <div class="step">
+            <div class="icon-tile"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h3 data-i18n="step1_t"></h3>
+            <p data-i18n="step1_d"></p>
+          </div>
+          <div class="step">
+            <div class="icon-tile"><i class="fa-solid fa-user-check"></i></div>
+            <h3 data-i18n="step2_t"></h3>
+            <p data-i18n="step2_d"></p>
+          </div>
+          <div class="step">
+            <div class="icon-tile"><i class="fa-solid fa-calendar-check"></i></div>
+            <h3 data-i18n="step3_t"></h3>
+            <p data-i18n="step3_d"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="why_title"></h2>
+          <p data-i18n="why_sub"></p>
+        </div>
+        <div class="grid grid-4">
+          <div class="why">
+            <div class="icon-tile"><i class="fa-solid fa-circle-check"></i></div>
+            <div>
+              <h3 data-i18n="why1_t"></h3>
+              <p data-i18n="why1_d"></p>
+            </div>
+          </div>
+          <div class="why">
+            <div class="icon-tile blue"><i class="fa-solid fa-tags"></i></div>
+            <div>
+              <h3 data-i18n="why2_t"></h3>
+              <p data-i18n="why2_d"></p>
+            </div>
+          </div>
+          <div class="why">
+            <div class="icon-tile"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h3 data-i18n="why3_t"></h3>
+              <p data-i18n="why3_d"></p>
+            </div>
+          </div>
+          <div class="why">
+            <div class="icon-tile blue"><i class="fa-solid fa-language"></i></div>
+            <div>
+              <h3 data-i18n="why4_t"></h3>
+              <p data-i18n="why4_d"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head"
+          style="display:flex;justify-content:space-between;align-items:end;gap:16px;max-width:none;flex-wrap:wrap">
+          <div>
+            <h2 data-i18n="trusted_title"></h2>
+            <p style="color:var(--muted)" data-i18n="trusted_sub"></p>
+          </div>
+          <a class="btn btn-secondary" href="providers.html" data-i18n="see_all"></a>
+        </div>
+        <div class="grid grid-3" id="topProviders">
+          <p class="loading">Loading…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="visit_us"></h2>
+          <p data-i18n="address_note"></p>
+        </div>
+        <div id="visitBox"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-bottom:0">
+      <div class="container">
+        <div class="cta">
+          <h2 data-i18n="cta_title"></h2>
+          <p data-i18n="cta_text"></p><a class="btn btn-lg" href="providers.html" data-i18n="cta_btn"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/providers-data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
+</body>
+
+</html>
